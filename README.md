@@ -11,4 +11,4 @@ O projeto consiste em um protótipo funcional desenvolvido no **Figma**, onde o 
 --- 
 ### 🚀 Como Visualizar
 Você pode conferir o projeto interativo diretamente no Figma através do link abaixo:
-https://www.figma.com/design/DPmWzhwTb4byv0NvakHQng/Agendamento_sa%C3%BAde_bem_estar?m=auto&t=DlFQCleNeZBAF9lI-6
+https://www.figma.com/design/DPmWzhwTb4byv0NvakHQng/Agendamento_sa%C3%BAde_bem_estar?node-id=0-1&t=g0bwRbelwGl2817R-0
